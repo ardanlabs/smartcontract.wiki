@@ -20,4 +20,60 @@ _For further class information, please see the **[Class Schedule](https://www.ev
 
 ## Course Curriculum
 
-This will be developed soon!!
+### 1.0 - Introduction
+Introduction to the class and all the engineering that you will learn.
+
+- 1.1: Design Philosophy, Guidelines, What to Expect
+- 1.2: Tooling to Install
+- 1.3: Initial Code for the Project
+
+### 2.0 - Smart Contract Dev Environment
+An understanding of what a smart contract is and what is needed to write code.
+
+- 2.1: Smart Contract Fundamentals
+  - 2.2: Understanding the deployment process
+  - 2.3: Understanding the costs
+- 2.3: Development Environment
+- 2.4: Running the Development Environment
+
+### 3.0 - Basic Smart Contract
+We start with writing a basic smart contract, deploying the contract, and interacting with it using Go.
+
+- 3.1: Writing the Contract
+- 3.2: Building the Contract
+- 3.3: Writing the Go Deployment Program
+- 3.4: Writing a Go Program to Access the Smart Contract API
+
+### 4.0 - Simplecoin Smart Contract
+We write a more complex smart contract to showcase more of the Solidity language.
+
+- 4.1: Writing the Contract
+- 4.2: Thinking about the cost of the API design
+- 4.3: Building the Contract
+- 4.4: Writing the Go Deployment Program
+- 4.5: Writing a Go Program to Access the Smart Contract API
+
+### 5.0 - Bank Smart Contract
+We write a production level smart contract used in the Liar's Dice game.
+
+- 5.1: Writing the Contract
+- 5.2: Thinking about the cost of the API design
+- 5.3: Building the Contract
+- 5.4: Writing the Go Deployment Program
+- 5.5: Writing a Go Program to Access the Smart Contract API
+
+### 6.0 - Bank Proxy Smart Contract
+We implement the proxy pattern for the bank smart contract.
+
+- 6.1: What is the proxy pattern
+- 6.2: Writing the Contract
+- 6.3: Thinking about the cost of the API design
+- 5.4 Building the Contract
+- 5.5: Writing the Go Deployment Program
+- 5.6: Writing a Go Program to Access the Smart Contract API
+
+### 7.0 - Accessing a TestNet
+
+- 7.1: Using a faucet to add money to your address
+- 7.2: Accessing a TestNet using Infura
+- 7.3: Deploying, testing, and interacting
