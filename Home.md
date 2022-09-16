@@ -21,3 +21,14 @@ The following contracts will be taught.
 - **Basic** : This implements a contract that support the writing and reading of mapped data.
 - **Simplecoin** : This implements a contract that is more complex and showcases more of the Solidity language.
 - **Bank** : This implements a contract that is used today and shows how to implement the proxy pattern.
+
+## Advanced Material
+
+Here is more advanced material about blockchain and smart contracts.
+
+[Ultimate Go: Liar's Dice](https://github.com/ardanlabs/liarsdice)  
+If you are looking for more advanced and practical material, this project implements a game of Liar's Dice where a crypto wallet is used for authentication and a smart contract is used to maintain the bank. Once a player is authenticated, they bet money for each game played and that money comes from their crypto wallet.
+
+[Ultimate Go: Advanced Engineering](https://github.com/ardanlabs/blockchain)  
+This project implements a semantically correct blockchain in Go. The implementation of the Ardan blockchain takes inspiration from both Bitcoin and Ethereum. This does not incorporate any smart contract development, but is good for advanced learning.
+
