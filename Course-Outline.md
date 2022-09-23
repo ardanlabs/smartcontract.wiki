@@ -11,6 +11,7 @@ This class is perfect for any Go developer wanting to better understand Ethereum
 - Writing and deploying a simple smart contract to learn the basics.
 - Writing a more complex smart contract to learn more of the language.
 - Writing a proxy based smart contract to learn how to handle code changes.
+- Writing a contract that can verify Ethereum digital signatures.
 - Learn the cost of API design and what you need to think about when building dApps.
 - Learn idioms and code style for the Solidity programming language.
 - Running a local version of Ethereum for development.
@@ -68,12 +69,22 @@ We implement the proxy pattern for the bank smart contract.
 - 6.1: What is the proxy pattern
 - 6.2: Writing the Contract
 - 6.3: Thinking about the cost of the API design
-- 5.4 Building the Contract
-- 5.5: Writing the Go Deployment Program
-- 5.6: Writing a Go Program to Access the Smart Contract API
+- 6.4: Building the Contract
+- 6.5: Writing the Go Deployment Program
+- 6.6: Writing a Go Program to Access the Smart Contract API
 
 ### 7.0 - Accessing a TestNet
 
 - 7.1: Using a faucet to add money to your address
 - 7.2: Accessing a TestNet using Infura
 - 7.3: Deploying, testing, and interacting
+
+### 8.0 - Digital Signature Verification
+We implement a smart contract that can receive a digital signature and verify it.
+
+- 8.1: What is a digital signature
+- 8.2: Writing the Contract
+- 8.3: Thinking about the cost of the API design
+- 8.4: Building the Contract
+- 8.5: Writing the Go Deployment Program
+- 8.6: Writing a Go Program to Access the Smart Contract API
