@@ -73,18 +73,26 @@ We implement the proxy pattern for the bank smart contract.
 - 6.5: Writing the Go Deployment Program
 - 6.6: Writing a Go Program to Access the Smart Contract API
 
-### 7.0 - Accessing a TestNet
-
-- 7.1: Using a faucet to add money to your address
-- 7.2: Accessing a TestNet using Infura
-- 7.3: Deploying, testing, and interacting
-
-### 8.0 - Digital Signature Verification
+### 7.0 - Digital Signature Verification
 We implement a smart contract that can receive a digital signature and verify it.
 
-- 8.1: What is a digital signature
-- 8.2: Writing the Contract
-- 8.3: Thinking about the cost of the API design
-- 8.4: Building the Contract
-- 8.5: Writing the Go Deployment Program
-- 8.6: Writing a Go Program to Access the Smart Contract API
+- 7.1: What is a digital signature
+- 7.2: Writing the Contract
+- 7.3: Thinking about the cost of the API design
+- 7.4: Building the Contract
+- 7.5: Writing the Go Deployment Program
+- 7.6: Writing a Go Program to Access the Smart Contract API
+
+### 8.0 - Book Smart Contract
+We implement a production level contract with business package and tests.
+
+- 8.1: Writing the Contract
+- 8.2: Writing the business package
+- 8.3: Writing the business package tests
+
+### 9.0 - Accessing a TestNet
+
+- 9.1: Using a faucet to add money to your address
+- 9.2: Accessing a TestNet using Infura
+- 9.3: Deploying, testing, and interacting
+
