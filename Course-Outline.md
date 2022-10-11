@@ -12,6 +12,7 @@ This class is perfect for any Go developer wanting to better understand Ethereum
 - Writing a more complex smart contract to learn more of the language.
 - Writing a proxy based smart contract to learn how to handle code changes.
 - Writing a contract that can verify Ethereum digital signatures.
+- Put it all together with a production level contract, business package, and tests.
 - Learn the cost of API design and what you need to think about when building dApps.
 - Learn idioms and code style for the Solidity programming language.
 - Running a local version of Ethereum for development.
