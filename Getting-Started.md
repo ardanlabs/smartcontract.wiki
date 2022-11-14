@@ -32,7 +32,7 @@ $ cd smartcontract
 
 ## Install the Dependences
 
-To install Ethereum (geth) and the Solidity compiler, run this make command.
+To install Ethereum (geth) and the Solidity compiler, run this make command. (Requires brew)
 
 ```
 $ make dev.setup
