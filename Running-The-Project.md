@@ -21,7 +21,7 @@ $ make geth-down
 
 ### Building Smart Contract
 
-The smart contract can be found in `app/basic/contracts/src/store.sol` and is a smart contract written in the Ethereum programming language called Solidity. It will be helpful to install the Solidity extension by Juan Blanco. To compile and build the smart contract, run the following make command.
+The smart contract can be found in `app/basic/contract/src/store/store.sol` and is a smart contract written in the Ethereum programming language called Solidity. It will be helpful to install the Solidity extension by Juan Blanco. To compile and build the smart contract, run the following make command.
 
 ```
 $ make basic-build
